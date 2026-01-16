@@ -19,6 +19,7 @@ import { SecretMessage } from './content/SecretMessage'
 import { WhyIBuiltThis } from './content/WhyIBuiltThis'
 
 import { CinematicIntro } from './components/CinematicIntro'
+import backgroundImage from './assets/wmremove-transformed.jpeg'
 
 interface WindowState {
   id: string;
@@ -98,8 +99,9 @@ function App() {
   }
 
   return (
+
     <div style={{ animation: 'fadeIn 2s ease-in-out' }}>
-      <Desktop background={konamiActive ? "#000000" : `url('src/assets/wmremove-transformed.jpeg')`} backgroundSize="cover" backgroundPosition="center">
+      <Desktop background={konamiActive ? "#000000" : `url(${backgroundImage})`} backgroundSize="cover" backgroundPosition="center">
         <DesktopIcon
           label="About Me"
           icon="👩‍💻"
